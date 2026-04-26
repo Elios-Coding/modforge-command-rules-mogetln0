@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "command-rules-mogetln0",
+  "version": "${version}",
+  "name": "DropMultiplier",
+  "description": "Adds /multiplier and /mobmulti commands to toggle and set block and mob drop multipliers (1–1000).",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/command-rules-mogetln0/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.modforge.commandrules.CommandRulesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
